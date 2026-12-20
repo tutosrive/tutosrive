@@ -7,6 +7,17 @@
 </a><a href="https://www.buymeacoffee.com/tutosrive" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 30px; max-height: 30px !important;"></a>
 </div>
 
+---
+
+## Linux Commands - Android app, reference for +1900 commands, check in: <div align="center"><a href="https://play.google.com/store/apps/details?id=com.srm.whysudo.pro"><img src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/others/whysudo/v1/playstore-getin.svg" height="40" /></a></div>
+<div align="center">
+<img src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/others/whysudo/v1/mc-main.webp" height="200"/>
+<img src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/others/whysudo/v1/mc-search.webp" height="200"/>
+<img src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/others/whysudo/v1/mc-allcommands.webp" height="200"/>
+</div>
+
+---
+
 <div align="center"><a href="https://openastral.pages.dev?ref=github.com/tutosrive/README.md"><img height="300px" alt="Open Astral Page Preview" src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/others/openastral-preview-v2.1.png" /></a></div>
 
 
